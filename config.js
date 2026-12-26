@@ -1,6 +1,6 @@
 /* Edit this file to customize your website. */
 window.SITE_CONFIG = {
-  name: "Blackvids",
+  name: "Thickhub",
   logoText: "▷",                 // Or use an image logo in the header later
   videosPerPage: 32,
   showTopAd: false,
